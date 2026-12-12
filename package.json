@@ -1,0 +1,15 @@
+{
+  "name": "nanocron",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 5-field cron scheduler and exponential-backoff retry daemon",
+  "main": "index.js",
+  "bin": {
+    "nanocron": "./bin/nanocron.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["cron", "scheduler", "retry", "daemon", "zero-dependency"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
